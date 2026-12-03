@@ -1,9 +1,8 @@
-# WEEK 3 GROUP EXERCISE AND ASSESSMENT
-**Agile Methodologies: From Client Problem to Agile Development Plan**
+# ECHOES Management System — Agile Development Plan
 
 ---
 
-## Exercise 1 — Understand the Client Problem
+## 1. Client Problem & Project Overview
 
 * **Project / Application Title:** ECHOES Management System (Web & Mobile Organizational Platform)
 * **Client / Organization:** ECHOES — Official University Band at Mindanao State University – Iligan Institute of Technology (MSU-IIT) (~50+ active members)
@@ -25,9 +24,9 @@
 
 ---
 
-## Exercise 2 — Map the Application Development Life Cycle
+## 2. Application Development Life Cycle
 
-### Visual Agile-Scrum Development Life-Cycle Diagram
+### Agile-Scrum Life-Cycle Diagram
 
 ```text
                     +-------------------------------------------------------+
@@ -80,7 +79,7 @@
 
 ---
 
-## Exercise 3 — Compare Sequential and Iterative Development
+## 3. Sequential vs. Iterative Development
 
 1. **What problems might occur if the client changes a requirement after development has already started?**
    Under a sequential (Waterfall) model, late requirement changes—such as adding the `WILL_BE_LATE` arrival-time option, switching attendance from RFID to dynamic rotating QR codes, or altering how managers view private class details—would force costly rework across frozen database schemas, backend endpoints, and mobile screens. Because testing only occurs at the end in sequential development, mismatches between how officers manage setlists and how the UI was coded would not be discovered until right before deployment, risking missed deadlines and unused software.
@@ -96,12 +95,12 @@
 4. **Why is frequent client feedback important for your particular application?**
    ECHOES operates with dynamic student schedules, shifting performance lineups, and voluntary member participation. If the mobile check-in or schedule upload feels tedious to busy university students, members will revert to Messenger and Google Sheets. Frequent feedback ensures the UX matches actual band habits and keeps storage/compute usage strictly within our ₱0 free-tier boundaries.
 
-### Group Conclusion
+### Conclusion
 An iterative Agile-Scrum approach is highly appropriate for the ECHOES Management System because our stakeholders are active university band officers whose exact workflow preferences—such as setlist formatting, excuse deadlines, and availability privacy—become clearer once they interact with real screens. Building in two-week vertical slices allows our five-person student team to validate high-risk technical components early, including free OCR parsing and dynamic QR code check-ins, while staying within free-tier resource limits. Rather than risking a single late delivery at the end of the semester, iterative sprints ensure continuous alignment with ECHOES' real rehearsal and gig calendar.
 
 ---
 
-## Exercise 4 — Convert Client Problems into Epics and User Stories
+## 4. Epics and User Stories
 
 *(Note: `US-01` through `US-24` represent the complete MVP User Story list. `US-25` through `US-28` are included at the end as Post-MVP / Future Reference stories for roadmap planning.)*
 
@@ -149,7 +148,7 @@ An iterative Agile-Scrum approach is highly appropriate for the ECHOES Managemen
 
 ---
 
-## Exercise 5 — Write Acceptance Criteria
+## 5. Acceptance Criteria
 
 * **US-01 (Individual Invite Generation):**
   * **Given** an authenticated Manager/Admin selects an existing unlinked member profile, **when** they generate an invitation, **then** the system creates a cryptographically random token, stores only its hash in PostgreSQL bound to that `member_id` with an expiration timestamp, and returns a shareable URL containing no raw member IDs.
@@ -210,7 +209,7 @@ An iterative Agile-Scrum approach is highly appropriate for the ECHOES Managemen
 
 ---
 
-## Exercise 6 — Create the Initial Product Backlog
+## 6. Initial Product Backlog
 
 *(Prioritized using MoSCoW: **Must Have** = Core MVP required for launch; **Should Have** = High-value Post-MVP v1.1; **Could Have** = Nice-to-have Post-MVP v2.0.)*
 
@@ -247,7 +246,7 @@ An iterative Agile-Scrum approach is highly appropriate for the ECHOES Managemen
 
 ---
 
-## Exercise 7 — Select and Justify Your Agile Approach
+## 7. Agile Approach Selection & Justification
 
 * **Selected Agile Approach:** **Scrum**
 
@@ -256,7 +255,7 @@ An iterative Agile-Scrum approach is highly appropriate for the ECHOES Managemen
 
 ---
 
-## Exercise 8 — Plan the First Sprint / Iteration
+## 8. Sprint 1 Plan
 
 * **Sprint / Iteration Duration:** 2 Weeks (14 Days)
 * **Sprint Goal:** Establish the project monorepo, normalized PostgreSQL database schema, RBAC permission engine, and end-to-end single-use token invitation and administrative approval workflow (a complete, secure authentication and onboarding vertical slice).
@@ -286,7 +285,7 @@ An iterative Agile-Scrum approach is highly appropriate for the ECHOES Managemen
 
 ---
 
-## Exercise 9 — Create the Initial Definition of Done
+## 9. Definition of Done
 
 A User Story or Sprint Backlog item is only marked **DONE** when all 7 conditions below are satisfied:
 
@@ -300,7 +299,7 @@ A User Story or Sprint Backlog item is only marked **DONE** when all 7 condition
 
 ---
 
-## Exercise 10 — Establish Team Workflow and Responsibilities
+## 10. Team Workflow & Responsibilities
 
 ### Scrum Kanban Board Workflow
 All Sprint tasks move across five columns on the team's **GitHub Projects Board**:
@@ -323,7 +322,7 @@ $$\text{BACKLOG} \rightarrow \text{TO DO (Sprint)} \rightarrow \text{IN PROGRESS
 
 ---
 
-## Exercise 11 — Mini-Retrospective and Risk Planning
+## 11. Risk Planning & Retrospective
 
 ### Risk Planning Matrix
 
